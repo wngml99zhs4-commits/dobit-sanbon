@@ -425,7 +425,7 @@ html[lang="ja"] body,html[lang="zh-CN"] body{word-break:normal;overflow-wrap:any
 .price-table + .naver-discount{margin-top:14px}
 @media(max-width:480px){.naver-discount .btn{width:100%}}
 
-/* ===== 다점포 통합 홈페이지 컴포넌트 (이 매장 미사용 · CSS만 유지) ===== */
+/* ===== 다점포 통합 홈페이지 ===== */
 /* 지점 선택 드롭다운 (details 기반 · 스크립트 없음) */
 .branch-select{position:relative;font-size:14.5px;font-weight:600}
 .branch-select summary{list-style:none;cursor:pointer;padding:6px 12px;border:1px solid var(--line);border-radius:100px;color:var(--accent-dark)}
@@ -531,7 +531,7 @@ html[lang="ja"] body,html[lang="zh-CN"] body{word-break:normal;overflow-wrap:any
 }
 @media(max-width:959px){.logo .branch{display:none}.fixed-bar .lbl{white-space:nowrap}}
 
-/* 추가 컴포넌트: 인스타 DM 준비 중 안내 · 자격 분류 제목 · 할인 없는 패키지 가격 */
+/* 인스타 DM 준비 중 안내 · 자격 분류 제목 · 할인 없는 패키지 가격 */
 .toast{position:fixed;left:50%;bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 14px);transform:translate(-50%,8px);z-index:200;width:max-content;max-width:calc(100vw - 32px);
   background:var(--ink);color:#fff;font-size:14px;font-weight:600;padding:11px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(62,54,46,.25);
   opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;text-align:center}
@@ -625,10 +625,229 @@ html.pf-open,html.pf-open body{overflow:hidden}
   .pf-actions{position:fixed;left:0;right:0;bottom:0;z-index:3;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg-card);border-top:1px solid var(--line-soft)}
 }
 
-/* ===== 두빗살롱 산본1호점 (2026-12-10) ===== */
-/* 로고 파일이 없어 글자 로고 사용 */
-.logo-text{font-weight:800;font-size:17px;letter-spacing:.14em;color:var(--ink)}
-@media(min-width:420px) and (max-width:959px){.logo .branch.keep{display:inline}}
-@media(max-width:380px){.logo-text{font-size:15px;letter-spacing:.08em}}
+/* ===== 인재채용 페이지 (#dv-recruit 안에서만 적용) ===== */
+#dv-recruit{
+  --r-bg:#f6f2ed;--r-card:#fcfaf7;--r-line:#e8e0d6;--r-ink:#3a302a;--r-soft:#7a6e65;
+  --r-accent:#9a7558;--r-accent-dark:#8b6a4f;
+  display:block;background:var(--r-bg);color:var(--r-ink);overflow-x:hidden;
+  font-family:"Noto Sans KR","Pretendard Variable",Pretendard,-apple-system,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+#dv-recruit *{box-sizing:border-box}
+#dv-recruit h1,#dv-recruit h2,#dv-recruit h3{color:var(--r-ink);letter-spacing:.03em;font-weight:700}
+#dv-recruit .dvr-wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+#dv-recruit .dvr-sec{padding:56px 0}
+#dv-recruit .dvr-alt{background:var(--r-card);border-top:1px solid var(--r-line);border-bottom:1px solid var(--r-line)}
+#dv-recruit .dvr-label{font-size:12px;letter-spacing:.32em;font-weight:700;color:var(--r-accent-dark)}
+#dv-recruit .dvr-head{text-align:center;margin-bottom:30px}
+#dv-recruit .dvr-head h2{font-size:clamp(22px,5vw,30px);margin-top:8px;line-height:1.4}
+#dv-recruit .dvr-head p{color:var(--r-soft);font-size:15px;margin-top:8px}
+
+#dv-recruit .dvr-hero{text-align:center;padding:60px 16px 44px;border-bottom:1px solid var(--r-line)}
+#dv-recruit .dvr-hero h1{font-size:clamp(24px,5.5vw,36px);margin-top:10px;line-height:1.4}
+#dv-recruit .dvr-hero p{color:var(--r-soft);font-size:15px;margin:14px auto 0;max-width:600px}
+#dv-recruit .dvr-crumb{margin-top:18px;font-size:13px;color:var(--r-soft)}
+#dv-recruit .dvr-crumb a{color:var(--r-accent-dark)}
+#dv-recruit .dvr-crumb .sep{margin:0 8px;color:var(--r-line)}
+
+#dv-recruit .dvr-grid{display:grid;gap:14px;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
+@media(min-width:720px){
+  #dv-recruit .dvr-grid-3{grid-template-columns:repeat(3,1fr)}
+  #dv-recruit .dvr-grid-4{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:960px){
+  #dv-recruit .dvr-sec{padding:80px 0}
+  #dv-recruit .dvr-grid-4{grid-template-columns:repeat(4,1fr)}
+}
+#dv-recruit .dvr-card{background:var(--r-card);border:1px solid var(--r-line);border-radius:0;box-shadow:none;padding:26px 22px}
+#dv-recruit .dvr-alt .dvr-card{background:var(--r-bg)}
+#dv-recruit .dvr-card h3{font-size:17px;line-height:1.45}
+#dv-recruit .dvr-card p{font-size:14px;color:var(--r-soft);margin-top:8px}
+#dv-recruit .dvr-num{font-size:26px;font-weight:300;color:var(--r-accent);letter-spacing:.06em;margin-bottom:10px}
+#dv-recruit .dvr-step{font-size:12px;letter-spacing:.22em;font-weight:700;color:var(--r-accent-dark);margin-bottom:8px}
+#dv-recruit .dvr-badge{display:inline-block;font-size:12px;font-weight:600;color:var(--r-accent-dark);border:1px solid var(--r-accent);padding:3px 10px;white-space:nowrap}
+
+#dv-recruit .dvr-hours{max-width:760px;margin:0 auto 22px;border:1px solid var(--r-line);background:var(--r-card);padding:22px}
+#dv-recruit .dvr-hours h3{font-size:16px;margin-bottom:12px}
+#dv-recruit .dvr-hours dl{display:grid;gap:8px;margin:0}
+#dv-recruit .dvr-hours dl>div{display:flex;gap:14px;font-size:14.5px}
+#dv-recruit .dvr-hours dt{width:64px;flex:none;font-weight:700;color:var(--r-accent-dark)}
+#dv-recruit .dvr-hours dd{margin:0}
+#dv-recruit .dvr-hours small{color:var(--r-soft);font-size:13px}
+@media(min-width:720px){#dv-recruit .dvr-hours dl{grid-template-columns:repeat(2,1fr)}}
+
+#dv-recruit .dvr-jobs{max-width:760px;margin:0 auto;display:grid;gap:14px}
+#dv-recruit .dvr-job-top,#dv-recruit .dvr-total-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+#dv-recruit .dvr-job-top h3,#dv-recruit .dvr-total-top h3{font-size:19px}
+
+#dv-recruit .dvr-table{width:100%;border-collapse:collapse;font-size:14.5px;border-top:1px solid var(--r-ink)}
+#dv-recruit .dvr-table th,#dv-recruit .dvr-table td{padding:12px 10px;border-bottom:1px solid var(--r-line);text-align:left;vertical-align:top}
+#dv-recruit .dvr-table tbody th{font-weight:600;color:var(--r-ink)}
+#dv-recruit .dvr-job .dvr-table td{text-align:right;font-weight:700;color:var(--r-accent-dark);white-space:nowrap}
+#dv-recruit .dvr-table thead th{font-size:13px;color:var(--r-soft);font-weight:600}
+
+#dv-recruit .dvr-notes{list-style:none;margin:14px 0 0;padding:0}
+#dv-recruit .dvr-notes li{position:relative;padding-left:14px;font-size:14px;color:var(--r-soft);margin-bottom:5px}
+#dv-recruit .dvr-notes li::before{content:"";position:absolute;left:2px;top:.72em;width:4px;height:4px;background:var(--r-accent)}
+
+#dv-recruit .dvr-total{max-width:760px;margin:0 auto 18px}
+#dv-recruit .dvr-edu{max-width:760px;margin:0 auto;background:var(--r-bg)}
+#dv-recruit .dvr-edu tbody th{white-space:nowrap;color:var(--r-accent-dark)}
+#dv-recruit .dvr-edu td:nth-child(2){white-space:nowrap}
+@media(max-width:599px){
+  #dv-recruit .dvr-edu thead{display:none}
+  #dv-recruit .dvr-edu tr{display:block;padding:12px 0;border-bottom:1px solid var(--r-line)}
+  #dv-recruit .dvr-edu th,#dv-recruit .dvr-edu td{display:inline;border:0;padding:0}
+  #dv-recruit .dvr-edu td:nth-child(2){margin-left:8px;color:var(--r-soft);font-size:13px}
+  #dv-recruit .dvr-edu td:last-child{display:block;margin-top:4px}
+}
+
+#dv-recruit .dvr-photos{max-width:760px;margin:22px auto 0;display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:720px){#dv-recruit .dvr-photos{grid-template-columns:repeat(4,1fr)}}
+#dv-recruit .dvr-photo-slot{aspect-ratio:4/3;border:1px dashed var(--r-line);background:var(--r-card);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--r-soft)}
+#dv-recruit .dvr-photos img,#dv-recruit .dvr-team img{width:100%;aspect-ratio:4/3;object-fit:cover}
+#dv-recruit .dvr-team{padding:0 0 22px}
+#dv-recruit .dvr-team img{border-bottom:1px solid var(--r-line)}
+#dv-recruit .dvr-team-wrap{max-width:760px;margin:0 auto}
+#dv-recruit .dvr-collage{width:100%;height:auto;border:1px solid var(--r-line);margin-bottom:14px}
+#dv-recruit .dvr-team .dvr-photo-slot{border:0;border-bottom:1px solid var(--r-line);background:var(--r-bg)}
+#dv-recruit .dvr-team h3,#dv-recruit .dvr-team p{padding:0 20px}
+#dv-recruit .dvr-team h3{margin-top:18px}
+
+#dv-recruit .dvr-benefits{max-width:760px;margin:0 auto;list-style:none;padding:0;display:grid;gap:0 28px;grid-template-columns:1fr}
+@media(min-width:600px){#dv-recruit .dvr-benefits{grid-template-columns:repeat(2,1fr)}}
+#dv-recruit .dvr-benefits li{position:relative;padding:13px 0 13px 20px;border-bottom:1px solid var(--r-line);font-size:15px}
+#dv-recruit .dvr-benefits li::before{content:"";position:absolute;left:3px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:var(--r-accent)}
+
+#dv-recruit .dvr-apply{max-width:760px;margin:0 auto;display:grid;gap:14px}
+@media(min-width:720px){#dv-recruit .dvr-apply{grid-template-columns:1fr 1fr}}
+#dv-recruit .dvr-sms{text-align:center}
+#dv-recruit .dvr-sms-label{font-size:12px;letter-spacing:.16em;font-weight:600;color:var(--r-soft)}
+#dv-recruit .dvr-sms-num{display:block;margin-top:8px;font-size:clamp(24px,6vw,30px);font-weight:800;letter-spacing:.02em;color:var(--r-accent-dark)}
+#dv-recruit .dvr-btn{display:inline-block;margin-top:16px;padding:12px 28px;background:var(--r-accent-dark);color:#fff;font-weight:700;font-size:15px}
+#dv-recruit .dvr-btn:hover{background:var(--r-ink)}
+#dv-recruit .dvr-addr{text-align:center;margin-top:28px;font-size:14px;color:var(--r-soft)}
+#dv-recruit .dvr-addr a{color:var(--r-accent-dark);font-weight:600;border-bottom:1px solid var(--r-accent)}
+#dv-recruit .dvr-photos{grid-template-columns:repeat(2,1fr)}
+#dv-recruit .dvr-photos img{aspect-ratio:3/4;border:1px solid var(--r-line)}
+@media(min-width:480px){#dv-recruit .dvr-photos{grid-template-columns:repeat(3,1fr)}}
+#dv-recruit .dvr-feature{max-width:760px;margin:0 auto 18px}
+#dv-recruit .dvr-feature img{width:100%;height:auto;border:1px solid var(--r-line)}
+#dv-recruit .dvr-feature figcaption{margin-top:8px;text-align:center;font-size:13px;color:var(--r-soft)}
+/* 팀 카드 사진 콜라주 (사진 수가 달라도 줄마다 칸을 나눠 빈칸 없이 채움) */
+#dv-recruit .dvr-team-card{padding:0 0 22px;display:flex;flex-direction:column}
+#dv-recruit .dvr-team-card h3{font-size:20px;font-weight:700;margin-top:18px;padding:0 20px}
+#dv-recruit .dvr-team-card p{color:var(--r-soft);padding:0 20px}
+#dv-recruit .dvr-mosaic{aspect-ratio:1/1;display:grid;grid-auto-rows:1fr;gap:3px;background:var(--r-card);overflow:hidden;border-bottom:1px solid var(--r-line)}
+#dv-recruit .dvr-mosaic-row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px;min-height:0}
+#dv-recruit .dvr-mosaic img{width:100%;height:100%;min-height:0;object-fit:cover;display:block}
+#dv-recruit .dvr-mosaic>img{grid-row:1/-1}
+#dv-recruit .dvr-mosaic .dvr-photo-slot{height:100%;aspect-ratio:auto;border:0;background:var(--r-bg)}
+/* 팀 카드 3개: 크기를 줄여 휴대폰에서도 한 줄 */
+#dv-recruit .dvr-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:760px;margin:0 auto}
+#dv-recruit .dvr-team-grid .dvr-team-card{padding-bottom:12px}
+#dv-recruit .dvr-team-grid .dvr-team-card h3{font-size:14px;margin-top:10px;padding:0 8px;letter-spacing:0}
+#dv-recruit .dvr-team-grid .dvr-team-card p{font-size:12px;line-height:1.5;margin-top:4px;padding:0 8px}
+@media(min-width:720px){
+  #dv-recruit .dvr-team-grid{gap:14px}
+  #dv-recruit .dvr-team-grid .dvr-team-card{padding-bottom:18px}
+  #dv-recruit .dvr-team-grid .dvr-team-card h3{font-size:18px;margin-top:14px;padding:0 16px}
+  #dv-recruit .dvr-team-grid .dvr-team-card p{font-size:13.5px;padding:0 16px}
+}
+/* 채용 · 매장 소개 */
+#dv-recruit .dvr-about{max-width:960px;margin:0 auto;display:grid;gap:20px}
+#dv-recruit .dvr-about-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+#dv-recruit .dvr-about-photos img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+#dv-recruit .dvr-about-text>p{font-size:15px;line-height:1.8}
+#dv-recruit .dvr-facts{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dv-recruit .dvr-facts li{background:var(--r-bg);border:1px solid var(--r-line);padding:14px 12px;text-align:center}
+#dv-recruit .dvr-facts strong{display:block;font-size:20px;font-weight:700;color:var(--r-accent-dark);letter-spacing:.02em}
+#dv-recruit .dvr-facts span{display:block;margin-top:2px;font-size:12.5px;color:var(--r-soft)}
+@media(min-width:720px){
+  #dv-recruit .dvr-about{grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+}
+#dv-recruit .dvr-about-text>p+p{margin-top:14px}
+#dv-recruit .dvr-about-text strong{color:var(--r-accent-dark);font-weight:700}
+
+/* ===== 디자이너 시술 사진 ===== */
+.pfg-item[hidden],.pfg-view[hidden],.pfg-nav[hidden]{display:none}
+.pfg-view-close{width:44px;height:44px;border:0;background:none;font-size:26px;line-height:1;color:var(--ink);cursor:pointer}
+.pfg-thumb{display:block;padding:0;border:0;background:var(--line-soft);cursor:zoom-in;aspect-ratio:1/1;overflow:hidden}
+.pfg-thumb img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform .3s}
+.pfg-thumb:hover img{transform:scale(1.04)}
+.pfg-view{position:fixed;inset:0;z-index:1010;display:flex;align-items:center;justify-content:center;background:rgba(30,26,22,.96);touch-action:pan-y}
+.pfg-big{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.pfg-count{position:absolute;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;color:#fff;font-size:14px;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+.pfg-view-close{position:absolute;top:calc(8px + env(safe-area-inset-top));right:8px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.pfg-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:50%;background:rgba(253,251,248,.88);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+.pfg-prev{left:12px}.pfg-next{right:12px}
+@media(min-width:720px){
+  .pfg-big{max-height:92vh}
+}
+@media(max-width:719px){
+  .pfg-nav{width:38px;height:38px;font-size:22px}
+  .pfg-prev{left:6px}.pfg-next{right:6px}
+}
+
+/* 시술 사진: 시술명·태그·카테고리 갤러리 */
+.pfg-item{min-width:0}
+.pfg-name{margin-top:6px;font-size:13.5px;font-weight:600;line-height:1.4}
+.pfg-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.pfg-tag{padding:1px 8px;border:1px solid var(--line);color:var(--accent-dark);font-size:12px}
+.pfg-tag:hover{border-color:var(--accent-dark)}
+.pfg-cap{position:absolute;left:0;right:0;bottom:calc(38px + env(safe-area-inset-bottom));padding:0 16px;text-align:center;color:#fff;font-size:15px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.8);pointer-events:none}
+.pfc-filter{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:16px}
+.pfc-btn{padding:7px 16px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.pfc-btn[aria-pressed="true"]{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
+.pfc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pfc-card{margin:0;min-width:0;background:var(--bg-card);border:1px solid var(--line-soft)}
+.pfc-card .pfg-thumb{width:100%}
+.pfc-cap{padding:8px 10px;font-size:13px;line-height:1.4}
+.pfc-cap a{color:var(--accent-dark);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+@media(min-width:720px){.pfc-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}
+
+/* 디자이너 소개 페이지: 한 사람씩 위아래로, 소개 아래에 시술 사진 */
+@media(min-width:720px){.designer-grid.designer-list{grid-template-columns:1fr;gap:28px}}
+.designer-pf{padding:18px 16px 20px;border-top:1px solid var(--line-soft)}
+.designer-pf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.designer-pf-title{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--accent-dark)}
+.designer-pf-title b{margin-left:6px;color:var(--ink-soft);font-weight:600;letter-spacing:0}
+.designer-pf-more{padding:4px 0;border:0;background:none;color:var(--accent-dark);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.designer-pf-more:hover,.designer-pf-more:focus-visible{text-decoration:underline;text-underline-offset:3px}
+/* 가로 한 줄: 휴대폰 2.5장 / 태블릿 3.5장 / PC 5장 */
+.designer-pf-rowwrap{position:relative}
+.designer-pf-row{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;user-select:none}
+.designer-pf-row::-webkit-scrollbar{display:none}
+.designer-pf-row.dragging{scroll-snap-type:none;cursor:grabbing}
+.designer-pf-row .pfg-item{flex:0 0 calc((100% - 16px) / 2.5);scroll-snap-align:start}
+.designer-pf-row .pfg-thumb,.pfa-grid .pfg-thumb{width:100%;aspect-ratio:4/5;border-radius:4px}
+.designer-card .designer-pf-row img,.pfa-grid img{width:100%;height:100%;aspect-ratio:auto}
+.designer-pf-arrow{display:none;position:absolute;top:calc(50% - 26px);transform:translateY(-50%);z-index:2;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:rgba(253,251,248,.94);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(62,54,46,.18)}
+.designer-pf-arrow:hover{color:var(--accent-dark);border-color:var(--accent-dark)}
+.designer-pf-arrow.prev{left:-12px}.designer-pf-arrow.next{right:-12px}
+@media(min-width:600px){.designer-pf-row .pfg-item{flex-basis:calc((100% - 24px) / 3.5)}}
+@media(min-width:960px){.designer-pf-row .pfg-item{flex-basis:calc((100% - 32px) / 5)}}
+@media(hover:hover) and (min-width:720px){
+  .designer-pf-arrow{display:block}
+  .designer-pf-arrow[hidden]{display:none}
+  .designer-pf-row{cursor:grab}
+}
+@media(min-width:720px){
+  .designer-list .designer-card{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:start}
+  .designer-list .designer-card>img{height:100%;min-height:100%}
+  .designer-list .designer-body{padding:26px 28px}
+  .designer-list .designer-pf{grid-column:1/-1;padding:22px 28px 26px}
+}
+/* 디자이너 전체 사진 창 */
+.pfa{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:var(--bg)}
+.pfa[hidden]{display:none}
+.pfa-top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;background:var(--bg-card);border-bottom:1px solid var(--line-soft)}
+.pfa-title{font-size:17px;letter-spacing:.03em}
+.pfa-title b{margin-left:6px;font-size:14px;color:var(--ink-soft);font-weight:600}
+.pfa-close{width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1;color:var(--ink);cursor:pointer}
+.pfa-body{flex:1;min-height:0;overflow-y:auto}
+.pfa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:var(--max);margin:0 auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}
+@media(min-width:720px){.pfa-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:24px 20px 40px}}
+
+/* ===== 두빗살롱 산본1호점 추가 (2026-12-11) ===== */
 .gallery-note{margin-top:14px;font-size:12.5px;color:var(--ink-soft);text-align:center}
 .price-table td .opt + .opt{margin-top:2px}
