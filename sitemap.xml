@@ -72,6 +72,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-sanbon.kr/gallery/"/>
   </url>
   <url>
+    <loc>https://dobit-sanbon.kr/story/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dobit-sanbon.kr/story/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-sanbon.kr/story/"/>
+  </url>
+  <url>
     <loc>https://dobit-sanbon.kr/faq/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
@@ -367,5 +374,26 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://dobit-sanbon.kr/ja/location/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dobit-sanbon.kr/zh/location/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-sanbon.kr/location/"/>
+  </url>
+  <url>
+    <loc>https://dobit-sanbon.kr/story/winter-perm-event/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dobit-sanbon.kr/story/winter-perm-event/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-sanbon.kr/story/winter-perm-event/"/>
+  </url>
+  <url>
+    <loc>https://dobit-sanbon.kr/story/high-layered-cut/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dobit-sanbon.kr/story/high-layered-cut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-sanbon.kr/story/high-layered-cut/"/>
+  </url>
+  <url>
+    <loc>https://dobit-sanbon.kr/story/location-parking/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dobit-sanbon.kr/story/location-parking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-sanbon.kr/story/location-parking/"/>
   </url>
 </urlset>
